@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arch-Tech: Inspiring Architecture Projects</title>
+  <link rel="stylesheet" href="home.css">
+  <script src="home.js" defer></script>
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="main-nav">
+    <div class="container nav-content">
+      <div class="logo">Arch<span>Tech</span></div>
+      <ul class="nav-links">
+        <li><a href="project.html">Projects</a></li>
+        <li><a href="home.html#products">Products</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="cta-button" id="bookConsultationBtn">Book a Consultation</button>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <header class="hero-section">
+    <div class="container hero-content">
+      <h1 style="display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap;">
+        Browse All
+        <span class="scrolling-word-container">
+          <span class="scrolling-words">
+            <span>Projects</span>
+            <span>Ideas</span>
+            <span>Designs</span>
+            <span>Inspiration</span>
+          </span>
+        </span>
+      </h1>
+      
+      <p>Discover thoughtfully designed and flawlessly executed projects, brought to life by our curated network of professionals. Each space blends creativity, functionality, and craftsmanship.</p>
+  
+  </header>
+  <main>
+    <section class="projects-list container">
+
+      <!-- Project Card 1 -->
+      <div class="project-card">
+        <img src="image.jpg" alt="Project photo">
+        <div class="card-info">
+          <h2>OJAS 24</h2>
+          <div class="project-meta">
+            <span>3470 Sq.Ft.</span> &bull;
+            <span>Shoolagiri, Tamil Nadu</span>
+          </div>
+          <p>Inside a 3,470 sq.ft Weekend Home Built from Earth and Debris.</p>
+        </div>
+      </div>
+
+      <!-- Project Card 2 -->
+      <div class="project-card">
+        <img src="image1.jpg" alt="Project 1">
+        <div class="card-info">
+          <h2>Project Title 1</h2>
+          <div class="project-meta"><span>3000 Sq.Ft.</span> &bull; <span>City, State</span></div>
+          <p>Short project description.</p>
+        </div>
+      </div>
+
+      <!-- Project Card 3 -->
+      <div class="project-card">
+        <img src="image.jpg" alt="Project 2">
+        <div class="card-info">
+          <h2>Project Title 2</h2>
+          <div class="project-meta"><span>3500 Sq.Ft.</span> &bull; <span>City, State</span></div>
+          <p>Short project description.</p>
+        </div>
+      </div>
+
+      <!-- Project Card 4 -->
+      <div class="project-card">
+        <img src="image.jpg" alt="Project 3">
+        <div class="card-info">
+          <h2>Project Title 3</h2>
+          <div class="project-meta"><span>3200 Sq.Ft.</span> &bull; <span>City, State</span></div>
+          <p>Short project description.</p>
+        </div>
+      </div>
+
+      <!-- Project Card 5 -->
+      <div class="project-card">
+        <img src="image.jpg" alt="Project 4">
+        <div class="card-info">
+          <h2>Project Title 4</h2>
+          <div class="project-meta"><span>4000 Sq.Ft.</span> &bull; <span>City, State</span></div>
+          <p>Short project description.</p>
+        </div>
+      </div>
+
+      <!-- Project Card 6 -->
+      <div class="project-card">
+        <img src="image.jpg" alt="Project 5">
+        <div class="card-info">
+          <h2>Project Title 5</h2>
+          <div class="project-meta"><span>2950 Sq.Ft.</span> &bull; <span>City, State</span></div>
+          <p>Short project description.</p>
+        </div>
+      </div>
+
+      <!-- Project Card 7 -->
+      <div class="project-card">
+        <img src="image.jpg" alt="Project 6">
+        <div class="card-info">
+          <h2>Project Title 6</h2>
+          <div class="project-meta"><span>3250 Sq.Ft.</span> &bull; <span>City, State</span></div>
+          <p>Short project description.</p>
+        </div>
+      </div>
+
+      <!-- Project Card 8 -->
+      <div class="project-card">
+        <img src="image.jpg" alt="Project 7">
+        <div class="card-info">
+          <h2>Project Title 7</h2>
+          <div class="project-meta"><span>3600 Sq.Ft.</span> &bull; <span>City, State</span></div>
+          <p>Short project description.</p>
+        </div>
+      </div>
+
+      <!-- Project Card 9 -->
+      <div class="project-card">
+        <img src="image.jpg" alt="Project 8">
+        <div class="card-info">
+          <h2>Project Title 8</h2>
+          <div class="project-meta"><span>4100 Sq.Ft.</span> &bull; <span>City, State</span></div>
+          <p>Short project description.</p>
+        </div>
+      </div>
+      
+
+    </section>
+  </main>
+  <section id="products" class="products-section">
+    <div class="container">
+      <div class="products-hero">
+        <h1>Explore <span class="highlight">1,000+</span> Products</h1>
+        <p>No matter how big or small your building, renovation or redecoration project may be, you'll find plenty of high-quality products to choose from.</p>
+      </div>
+      <div class="carousel-wrapper">
+        <button class="arrow left" onclick="scrollCarousel('left')">
+          <svg width="24" height="24" viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+        </button>
+        <div class="carousel-container" id="carousel">
+          <div class="carousel">
+            <!-- Repeat for each product -->
+            <div class="product-card">
+              <img src="https://images.pexels.com/photos/1457842/pexels-photo-1457842.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Bathroom">
+              <div class="product-overlay"><h3 class="product-title">Bathroom</h3></div>
+            </div>
+            <div class="product-card">
+              <img src="https://images.pexels.com/photos/1396132/pexels-photo-1396132.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Building">
+              <div class="product-overlay"><h3 class="product-title">Building</h3></div>
+            </div>
+            <div class="product-card">
+              <img src="https://images.pexels.com/photos/1396132/pexels-photo-1396132.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Building">
+              <div class="product-overlay"><h3 class="product-title">Building</h3></div>
+            </div>
+            <div class="product-card">
+              <img src="https://images.pexels.com/photos/1396132/pexels-photo-1396132.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Building">
+              <div class="product-overlay"><h3 class="product-title">Building</h3></div>
+            </div>
+            <div class="product-card">
+              <img src="https://images.pexels.com/photos/1396132/pexels-photo-1396132.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Building">
+              <div class="product-overlay"><h3 class="product-title">Building</h3></div>
+            </div>
+            <div class="product-card">
+              <img src="https://images.pexels.com/photos/1396132/pexels-photo-1396132.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Building">
+              <div class="product-overlay"><h3 class="product-title">Building</h3></div>
+            </div>
+            <div class="product-card">
+              <img src="https://images.pexels.com/photos/1396132/pexels-photo-1396132.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Building">
+              <div class="product-overlay"><h3 class="product-title">Building</h3></div>
+            </div>
+            <div class="product-card">
+              <img src="https://images.pexels.com/photos/1396132/pexels-photo-1396132.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Building">
+              <div class="product-overlay"><h3 class="product-title">Building</h3></div>
+            </div>
+            <div class="product-card">
+              <img src="https://images.pexels.com/photos/1396132/pexels-photo-1396132.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Building">
+              <div class="product-overlay"><h3 class="product-title">Building</h3></div>
+            </div>
+            <div class="product-card">
+              <img src="https://images.pexels.com/photos/1396132/pexels-photo-1396132.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Building">
+              <div class="product-overlay"><h3 class="product-title">Building</h3></div>
+            </div>
+            <div class="product-card">
+              <img src="https://images.pexels.com/photos/1396132/pexels-photo-1396132.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Building">
+              <div class="product-overlay"><h3 class="product-title">Building</h3></div>
+            </div>
+            
+            <!-- Add more product cards as needed -->
+          </div>
+        </div>
+        <button class="arrow right" onclick="scrollCarousel('right')">
+          <svg width="24" height="24" viewBox="0 0 24 24"><path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+  
+  <section class="workflow-section">
+    <div class="container workflow-container">
+      <div class="workflow-intro">
+        <h2>Plan with<br><span>confidence</span></h2>
+        <p>
+          Over the years, we’ve fine-tuned a workflow that takes the guesswork out of building — guiding every project from first ideas to final execution. We work across all budgets and scales, helping bring spaces to life with the right team, clear direction, and a process that works.
+        </p>
+        <a href="#" class="workflow-link">Begin with Inspirations</a>
+      </div>
+      <div class="workflow-steps">
+        <div class="workflow-step">
+          <div class="workflow-step-visual">
+
+          </div>
+          <div class="workflow-step-number">1</div>
+          <div class="workflow-step-title">Pre Design</div>
+          <div class="workflow-step-desc">
+            We study your goals, site conditions, budget, and lifestyle to define the right approach and project direction.
+          </div>
+          <a href="#" class="start-project-btn">Start your Project →</a>
+        </div>
+        <div class="workflow-step">
+          <div class="workflow-step-visual">
+          </div>
+          <div class="workflow-step-number">2</div>
+          <div class="workflow-step-title">Design</div>
+          <div class="workflow-step-desc">
+            We align the right team, then translate your vision into drawings, material palettes, and detailed plans.
+          </div>
+          <a href="#" class="start-project-btn">Start your Project →</a>
+        </div>
+        <div class="workflow-step">
+          <div class="workflow-step-visual">
+          </div>
+          <div class="workflow-step-number">3</div>
+          <div class="workflow-step-title">Pre Execution</div>
+          <div class="workflow-step-desc">
+            All drawings, vendors, contracts, and schedules are finalized to ensure a seamless site kickoff.
+          </div>
+          <a href="#" class="start-project-btn">Start your Project →</a>
+        </div>
+        <div class="workflow-step">
+          <div class="workflow-step-visual">
+          </div>
+          <div class="workflow-step-number">4</div>
+          <div class="workflow-step-title">Execution</div>
+          <div class="workflow-step-desc">
+            Construction begins on-site. We handle coordination, quality checks, and timelines till completion.
+          </div>
+          <a href="#" class="start-project-btn">Start your Project →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-grid">
+
+      <div class="footer-brand">
+        <div class="footer-logo">Arch<span>Tech</span></div>
+        <p>Your partner for creative design, real projects, and flawless execution.</p>
+
+        <div class="footer-social">
+          <a href="#"><img src="icon-fb.svg" alt="Facebook"></a>
+          <a href="#"><img src="icon-ig.svg" alt="Instagram"></a>
+          <a href="#"><img src="icon-yt.svg" alt="YouTube"></a>
+          <a href="#"><img src="icon-x.svg" alt="X"></a>
+        </div>
+      </div>
+
+      <div>
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#">Explore Projects</a></li>
+          <li><a href="#">Find Products</a></li>
+          <li><a href="#">Book Consultation</a></li>
+          <li><a href="#">FAQs</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="#">contact@archtech.com</a></li>
+          <li><a href="#">+91-12345-67890</a></li>
+          <li><a href="#">Bangalore, India</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Newsletter</h3>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Your Email" required>
+          <button type="submit">Join</button>
+        </form>
+      </div>
+
+    </div>
+
+    <div class="footer-copyright">
+      &copy; Developer-Manognamadiraju.
+    </div>
+  </footer>
+
+
+  <!-- CONSULTATION MODAL -->
+  <div id="consultation-modal" class="modal-overlay">
+    <div class="modal-content">
+      <button class="close-modal">&times;</button>
+      <h2>Book a Consultation</h2>
+
+      <form class="consultation-form" id="consultationForm">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <input type="text" name="location" placeholder="Project Location">
+        <textarea name="description" placeholder="Briefly describe your project" rows="3"></textarea>
+        <button type="submit">Submit</button>
+      </form>
+
+      <div id="consultMsg" style="display:none; color: var(--accent); margin-top:12px;">
+        Thank you for booking your consultation!
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
+

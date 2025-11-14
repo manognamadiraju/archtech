@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact Us | ArchTech</title>
+    <link rel="stylesheet" href="contact.css">
+</head>
+
+<body>
+    <!-- NAVIGATION -->
+    <nav class="main-nav">
+        <div class="container nav-content">
+            <div class="logo">Arch<span>Tech</span></div>
+            <ul class="nav-links">
+                <li><a href="project.html">Projects</a></li>
+                <li><a href="home.html#products">Products</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="cta-button" id="bookConsultationBtn">Book a Consultation</button>
+        </div>
+    </nav>
+    <main>
+        <section class="contact-section container">
+            <div class="contact-layout">
+                <div class="contact-info">
+                    <h1>How Can We Assist<br>You Today?</h1>
+                    <p>Need some assistance? Feel free to send us a message using this form, and we'll respond promptly!
+                    </p>
+                    <div class="contact-details">
+                        <div>
+                            <h4>Visit Us</h4>
+                            <span>Hyderabad, Telangana</span>
+                        </div>
+                        <div>
+                            <h4>Mail Us</h4>
+                            <span>info@archtech.com</span>
+                        </div>
+                        <div>
+                            <h4>Call Us</h4>
+                            <span>+91 9000258328</span>
+                        </div>
+                        <div>
+                            <h4>Check out FAQs</h4>
+                            <span>Get Quick Answers</span>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="flex-row">
+                        <input type="text" name="first" placeholder="First Name" required>
+                        <input type="text" name="last" placeholder="Last Name" required>
+                    </div>
+                    <input type="phone number" name="phone number" placeholder="Phone Number" required>
+                    <input type="text" name="subject" placeholder="Your Subject" required>
+                    <textarea name="message" placeholder="Your Message" required></textarea>
+                    <button type="submit">Send Message →</button>
+                    <div id="contactMsg" style="display:none; color: var(--accent); margin-top: 12px;">
+                        Thank you for contacting us!
+                    </div>
+                </form>
+                <script>
+                    document.addEventListener('DOMContentLoaded', function () {
+                        var form = document.getElementById('contactForm');
+                        var msg = document.getElementById('contactMsg');
+                        if (!form || !msg) return;
+                        form.addEventListener('submit', function (e) {
+                            e.preventDefault();
+                            msg.style.display = 'block';
+                            form.reset();
+                            setTimeout(function () { msg.style.display = 'none'; }, 1800);
+                        });
+                    });
+                </script>
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>
